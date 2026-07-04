@@ -28,22 +28,19 @@ export default function RT61Page() {
     {
       title: "Balai RW 17",
       desc: "Balai RW 17 merupakan sarana fasilitas umum yang berfungsi sebagai pusat interaksi, koordinasi, dan pelayanan bagi seluruh warga di lingkungan RW 17, sekaligus menjadi tempat musyawarah serta pusat penyimpanan dan pengelolaan barang inventaris demi mendukung kelancaran berbagai kegiatan kemasyarakatan.",
-      images: [],
+      images: ["/images/RT 61/balai-rw.png"],
     },
     {
       title: "Gedung Dakwah dan Tarbiyatul Qur'an PRM Karanganyar",
       desc: "Merupakan fasilitas keagamaan yang berfungsi sebagai pusat dakwah Islam dan pendidikan Al-Qur'an (TPA/TPQ) bagi masyarakat sekitar. Tempat ini menjadi ruang bersama untuk kajian rutin serta musyawarah warga guna memperkuat ukhuwah islamiyah dan mencetak generasi yang Qur'ani di wilayah Karanganyar.",
-      images: [
-        "/images/RT-61-GD.jpeg",
-        "/images/RT 61/RT-61-GD-1.jpeg",
-      ],
+      images: ["/images/RT-61-GD.jpeg", "/images/RT 61/RT-61-GD-1.jpeg"],
     },
     {
       title: "Musholla Al Ukhwah",
       desc: "TPA Aisyiyah Al Ukhuwwah adalah lembaga pendidikan agama Islam yang berfokus pada pengajaran Al-Qur'an dan nilai-nilai keislaman bagi anak-anak di lingkungan RW 17. TPA ini bertujuan untuk membentuk generasi muda yang berakhlak mulia, berpengetahuan agama, dan memiliki pemahaman yang kuat tentang ajaran Islam sejak usia dini.",
       images: [
         "/images/RT-61-M-ukuwah-1.jpeg",
-        "/images/RT-61-M-ukuwah-2.jpeg"
+        "/images/RT-61-M-ukuwah-2.jpeg",
       ],
     },
   ];
