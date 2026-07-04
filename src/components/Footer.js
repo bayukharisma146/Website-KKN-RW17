@@ -11,17 +11,16 @@ export default function Footer() {
         {/* LEFT */}
         <div className="space-y-6">
           <div>
-            <h2 className="text-xl font-semibold">KKN Website</h2>
+            <h2 className="text-xl font-semibold">INFROMASI</h2>
             <p className="mt-2 text-sm text-white/70 leading-relaxed max-w-md">
-              Website resmi kegiatan KKN yang berisi informasi program,
-              dokumentasi, dan kontak.
+              Pusat dokumentasi seluruh kegiatan warga dan informasi program
+              lingkungan. Mari bersama membangun RW 17 yang aman dan sejahtera.
             </p>
           </div>
 
           <div>
             <h3 className="text-sm font-semibold text-white mb-2">Kontak</h3>
-            <p className="text-sm text-white/70">Email: kkn@example.com</p>
-            <p className="text-sm text-white/70">Telp: 0812-3456-7890</p>
+            <p className="text-sm text-white/70">Telp: 0819-0371-5139</p>
             <p className="text-sm text-white/70">
               Lokasi: Yogyakarta, Indonesia
             </p>
@@ -30,9 +29,7 @@ export default function Footer() {
 
         {/* RIGHT MAP */}
         <div className="space-y-3">
-          <h3 className="text-sm font-semibold">
-            Lokasi RW 17 Brontokusuman
-          </h3>
+          <h3 className="text-sm font-semibold">Lokasi RW 17 Brontokusuman</h3>
 
           <div className="overflow-hidden rounded-2xl border border-white/10 shadow-xl">
             <iframe

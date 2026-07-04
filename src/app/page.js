@@ -21,10 +21,7 @@ export default function Home() {
       title: "RT 62",
       href: "/rt/rt62",
       desc: "Berfokus pada kreativitas warga dan ekonomi kreatif.",
-      images: [
-        "images/RT-62-Bank-sampah.jpeg",
-        "images/RT-62-BS.jpeg",
-      ],
+      images: ["images/RT-62-Bank-sampah.jpeg", "images/RT-62-BS.jpeg"],
     },
     {
       title: "RT 63",
@@ -32,16 +29,15 @@ export default function Home() {
       desc: "Lingkungan asri yang mendukung desa wisata.",
       images: [
         "images/RT-63-TK-Paud.jpeg",
+        "images/RT 63/RT-63-TPU-Makam.jpg",
+        "images/RT 63/RT-63-Gamelan.jpeg",
       ],
     },
     {
       title: "RT 83",
       href: "/rt/rt83",
       desc: "Aktif dalam kegiatan sosial dan UMKM masjid.",
-      images: [
-        "images/RT-83-Balai.jpeg",
-        "images/RT-83-Balai-1.jpeg",
-      ],
+      images: ["images/RT-83-Balai.jpeg", "images/RT-83-Balai-1.jpeg"],
     },
   ];
 

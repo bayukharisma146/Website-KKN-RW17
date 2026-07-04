@@ -33,7 +33,7 @@ export default function About() {
                 RW 17 juga didukung oleh berbagai fasilitas yang menunjang
                 aktivitas masyarakat, seperti RTHP Karanganyar RW 17 yang
                 digunakan untuk kegiatan warga, posyandu, dan sosialisasi.
-                Selain itu, terdapat TPA Aisyiyah Al Ukhuwwah sebagai sarana
+                Selain itu, terdapat TPA sebagai sarana
                 pendidikan agama bagi anak-anak serta Masjid Al-Irsyad yang
                 menjadi pusat kegiatan ibadah dan sosial masyarakat. Keberadaan
                 fasilitas tersebut mencerminkan komitmen warga dalam membangun

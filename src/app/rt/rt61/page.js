@@ -34,7 +34,8 @@ export default function RT61Page() {
       title: "Gedung Dakwah dan Tarbiyatul Qur'an PRM Karanganyar",
       desc: "Merupakan fasilitas keagamaan yang berfungsi sebagai pusat dakwah Islam dan pendidikan Al-Qur'an (TPA/TPQ) bagi masyarakat sekitar. Tempat ini menjadi ruang bersama untuk kajian rutin serta musyawarah warga guna memperkuat ukhuwah islamiyah dan mencetak generasi yang Qur'ani di wilayah Karanganyar.",
       images: [
-        "/images/RT-61-GD.jpeg"
+        "/images/RT-61-GD.jpeg",
+        "/images/RT 61/RT-61-GD-1.jpeg",
       ],
     },
     {
@@ -47,29 +48,6 @@ export default function RT61Page() {
     },
   ];
 
-  const activities = [
-    {
-      title: "Kerja Bakti",
-      date: "15 Juni 2026",
-      desc: "Warga bersama-sama membersihkan lingkungan, saluran air, dan fasilitas umum guna menciptakan kawasan yang bersih dan nyaman.",
-      size: "large",
-      images: [
-        "/images/kegiatan/kerjabakti1.jpg",
-        "/images/kegiatan/kerjabakti2.jpg",
-        "/images/kegiatan/kerjabakti3.jpg",
-      ],
-    },
-    {
-      title: "Rapat Bulanan",
-      date: "7 Juni 2026",
-      desc: "Musyawarah rutin membahas evaluasi kegiatan serta program yang akan dilaksanakan oleh warga RT.",
-      size: "small",
-      images: [
-        "/images/kegiatan/rapat1.jpg",
-        "/images/kegiatan/rapat2.jpg",
-      ],
-    },
-  ];
 
   return (
     <main className="min-h-screen bg-gradient-to-b from-white via-slate-50 to-white text-slate-800">
@@ -183,20 +161,8 @@ export default function RT61Page() {
                 desc: "Warga bersama-sama membersihkan lingkungan, saluran air, dan fasilitas umum guna menciptakan kawasan yang bersih dan nyaman.",
                 size: "large",
                 images: [
-                  "/images/kegiatan/kerjabakti1.jpg",
-                  "/images/kegiatan/kerjabakti2.jpg",
-                  "/images/kegiatan/kerjabakti3.jpg",
-                ],
-              },
-
-              {
-                title: "Rapat Bulanan",
-                date: "7 Juni 2026",
-                desc: "Musyawarah rutin membahas evaluasi kegiatan serta program yang akan dilaksanakan oleh warga RT.",
-                size: "small",
-                images: [
-                  "/images/kegiatan/rapat1.jpg",
-                  "/images/kegiatan/rapat2.jpg",
+                  "/images/RT 83/RT-83-Kerja Bakti-24 Mei 2026-1.jpeg",
+                  "/images/RT 83/RT-83-Kerja Bakti-24 Mei 2026.jpeg",
                 ],
               },
             ].map((item, index) => (
