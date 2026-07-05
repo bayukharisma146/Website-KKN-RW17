@@ -27,12 +27,12 @@ export default function Gallery() {
     {
       title: "Posyandu lansia",
       desc: "Kegiatan pemeriksaan kesehatan lansia",
-      images: ["/images/gallery/Posyandu-Lansia-1.jpg", "/images/gallery/Posyandu-Lansia-2.jpg"],
+      images: ["/images/gallery/Posyandu-lansia-1.jpg", "/images/gallery/Posyandu-lansia-2.jpg"],
     },
     {
       title: "Takbiran Keliling",
       desc: "Kegiatan takbiran keliling meperingati hari raya idul adha",
-      images: ["/images/gallery/Takbiran-Keliling-1.jpg", "/images/gallery/Takbiran-Keliling-2.jpg"],
+      images: ["/images/gallery/Takbiran-keliling-1.jpg", "/images/gallery/Takbiran-keliling-2.jpg"],
     },
     {
       title: "Ecoprint",
